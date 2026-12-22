@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Hacked Account</title>
+<meta name="description" content="Hack one employee at a made-up company, watch how far it spreads, then take away the access nobody needs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#top">One Hacked Account</a>
+  <a class="btn dark" href="https://github.com/v-bajpai/one-hacked-account">View code</a>
+</header>
+<main id="top">
+  <div class="wrap intro">
+    <h1>It only takes one</h1>
+    <p>Juniper &amp; Vale sells furniture, and it isn't real. Pick someone who works there and pretend their password was stolen.</p>
+  </div>
+
+  <section class="wrap" id="hack" aria-label="The company">
+    <div class="board" id="board">
+      <div class="score" aria-live="polite">
+        <p id="status">Pick an account to hack</p>
+        <p class="big"><b id="records">0</b> <span>records exposed</span></p>
+        <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+        <p id="detail">Rosa in marketing is a good one to start with.</p>
+      </div>
+      <div class="map" id="map">
+        <svg id="lines" aria-hidden="true"></svg>
+        <div class="col"><h2>Accounts</h2><ul id="accounts"></ul></div>
+        <div class="col right"><h2>Systems</h2><ul id="systems"></ul></div>
+      </div>
+      <p class="story" id="story" hidden></p>
+    </div>
+  </section>
+
+  <section class="wrap" id="review">
+    <h2 class="title">Now fix it</h2>
+    <p class="lead">These permissions haven't been used in over 60 days. Remove the ones people don't need. Be careful, because some are rarely used but still part of someone's job.</p>
+    <div class="progress"><p>If any one account is hacked, on average <b id="average"></b> of all records are exposed.</p><div class="meter" aria-hidden="true"><i id="averagebar"></i></div></div>
+    <ul class="grants" id="grants"></ul>
+    <div class="finish"><button class="btn dark" id="finish" type="button">Finish the review</button><button class="btn" id="again" type="button">Start over</button></div>
+    <div class="result" id="result" role="status" hidden></div>
+  </section>
+
+  <section class="wrap why">
+    <h2 class="title">Why this works</h2>
+    <div class="facts">
+      <div><h3>Access piles up</h3><p>People change jobs, cover for coworkers, and leave. Their old permissions often stay behind.</p></div>
+      <div><h3>Admin access opens more accounts</h3><p>Someone who can reset passwords can log in as anyone whose password they reset. That's how one account turns into all of them.</p></div>
+      <div><h3>Least privilege shrinks the damage</h3><p>Give each account only what its job needs. It won't stop every hack, but it limits how far one gets.</p></div>
+      <div><h3>Some accounts stay powerful</h3><p>The IT admin can still reach everything after a perfect review. Accounts like that need extra protection, such as a security key.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><p>Built by <a href="https://v-bajpai.github.io">Vedika Bajpai</a>. The company and everyone in it are made up.</p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
